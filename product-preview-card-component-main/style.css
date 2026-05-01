@@ -1,0 +1,112 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+
+.{
+    padding: 0;
+    margin: 0;
+}
+body{
+     background-color: hsl(30, 38%, 92%);
+     height: 100vh;
+     padding: 0;
+    margin: 0;
+
+}
+.main{
+     display: flex;
+     align-items: center;
+     justify-content: center;
+
+     height: 100vh;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    width: 50%;
+}
+
+.img-container img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px 0px 0px 10px;
+}
+.details-container{
+    background-color: white;
+    border-radius: 0px 10px 10px 0px ;
+    width: 80%;
+    padding-right: 0;
+    padding-left: 2rem;
+}
+#brand{
+    font-family: "Montserrat", sans-serif;
+    font-size: smaller;
+    padding-top: 1rem;
+    color:  hsl(228, 12%, 48%);
+}
+#title{
+    font-family: "fraunces", Arial, Helvetica, sans-serif;
+    font-size: 2.2rem;
+    max-inline-size: 10ch;
+    font-weight: 600;
+}
+#about{
+    max-inline-size: 25ch;
+    line-height: 1.7;
+    font-family: "montserrat";
+    font-size: 14px;
+}
+#price{
+    display: flex;
+    text-align: center;
+
+}
+#price #main-price{
+    color: hsl(158, 36%, 37%);
+    font-family: "fraunces";
+    font-size: 1.8rem;
+    font-weight: 500;
+}
+#price #slashed-price{
+    text-decoration: line-through;
+    color: hsl(228, 12%, 48%);
+    padding-left: 2rem;
+    padding-top: 1rem;
+}
+.button-container{
+    display: flex;
+    justify-content: center;
+    width: 80%;
+}
+button{
+    background-color: hsl(158, 36%, 37%);
+    border: 0;
+    border-radius: 5px;
+    padding: 0.7rem 2.5rem;
+    font-size: 0.8rem;
+    color: white;
+    text-align: center;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+
+}
+button span{
+    padding-right:0.5rem ;
+}
+
+@media (max-width:600px){
+    .container{
+        display: flex;
+        flex-direction: column;
+    }
+    
+}
+
+
+
+
+
+
+.attribution { font-size: 0.6875rem; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
